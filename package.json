@@ -48,11 +48,11 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@commitlint/cli": "^21.2.2",
+    "@commitlint/cli": "^21.3.0",
     "@illodev/workfile": "workspace:*",
     "husky": "^9.1.7",
-    "marked": "18.0.13",
-    "playwright": "^1.63.0"
+    "marked": "18.3.0",
+    "playwright": "^1.65.1"
   },
   "pnpm": {
     "overrides": {
